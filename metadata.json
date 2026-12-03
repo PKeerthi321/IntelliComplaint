@@ -1,0 +1,6 @@
+{
+  "name": "IntelliComplain",
+  "description": "AI-Powered Complaint Management System for e-commerce customer support teams using Google Gemini to extract issues, categorize, prioritize, and route complaints.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
